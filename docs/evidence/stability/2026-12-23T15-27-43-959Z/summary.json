@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "iterations": 20,
+  "launchP50Ms": 1711,
+  "launchP95Ms": 5226,
+  "failedIterations": 4
+}

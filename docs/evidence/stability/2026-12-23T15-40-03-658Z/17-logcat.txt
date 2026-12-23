@@ -1,0 +1,270 @@
+--------- beginning of system
+12-23 12:41:48.450   547  2394 W ActivityTaskManager: callingPackage for (uid=2000, pid=16575) has no WPC
+12-23 12:41:48.494   547  2394 I ActivityTaskManager: START u0 {act=android.intent.action.DIAL flg=0x10000000 cmp=com.google.android.dialer/com.android.dialer.main.impl.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+12-23 12:41:48.495   748   805 V WindowManagerShell: Transition requested: android.os.BinderProxy@f217337 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=72 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.DIAL flg=0x10000000 cmp=com.google.android.dialer/com.android.dialer.main.impl.MainActivity } baseActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} topActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} origActivity=null realActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} numActivities=1 lastActiveTime=5434421 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5e300a4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{eb16e0d com.android.dialer.main.impl.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-23 12:41:48.500   748   805 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity}
+12-23 12:41:48.502   547   908 W WindowManager: Failed looking up window session=Session{afe44 748:u0a10168} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6034 com.android.server.wm.WindowManagerService.removeWindow:1974 com.android.server.wm.Session.remove:231 
+12-23 12:41:48.510   547  1120 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2400 ROTATION_0}
+--------- beginning of main
+12-23 12:41:48.524   430   430 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-23 12:41:48.560   748   826 V SnapshotDrawerUtils: Drawing snapshot surface sizeMismatch=true
+12-23 12:41:48.574 15762 15800 D EGL_emulation: app_time_stats: avg=349.17ms min=8.04ms max=2592.66ms count=8
+12-23 12:41:48.645 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.onStart:539 enter
+12-23 12:41:48.646 16057 16057 I DialerPermissionsUtil: com.android.dialer.permissions.PermissionsUtil.registerPermissionReceiver:292 Permission: android.permission.READ_CONTACTS
+12-23 12:41:48.647   547   570 V WindowManager: Sent Transition #209 createdAt=12-23 12:41:48.488 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=72 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.DIAL flg=0x10000000 cmp=com.google.android.dialer/com.android.dialer.main.impl.MainActivity } baseActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} topActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} origActivity=null realActivity=ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity} numActivities=1 lastActiveTime=5434421 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4273e05 Task{608c595 #72 type=standard A=10130:com.google.android.dialer}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{6791e5a com.android.dialer.main.impl.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-23 12:41:48.647   547   570 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-23 12:41:48.647   547   570 V WindowManager:     info={id=209 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{4273e05 Task{608c595 #72 type=standard A=10130:com.google.android.dialer}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=72)/@0xb158649 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{884d5d8 Task{ff87645 #69 type=standard A=10152:com.google.android.apps.maps}}} m=TO_BACK f=NONE leash=Surface(name=Task=69)/@0xa0536ec sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-23 12:41:48.652 16057 16057 I DialerSearchFragment: com.android.dialer.searchfragment.list.SearchFragment.onLoadFinished:538 Loader finished: ijq{fc6cc07 id=2}
+12-23 12:41:48.653 16057 16057 W DialerFrameMetricServiceImpl: com.google.android.libraries.performance.primes.metrics.jank.FrameMetricServiceImpl.stopAsFuture:365 Measurement not found: MeasurementKey{rawStringEventName=null, noPiiEventName=ContactSearch.Directories.Jank, isActivity=false}
+12-23 12:41:48.655   748   805 V WindowManagerShell: onTransitionReady android.os.BinderProxy@f217337: {id=209 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@345922f} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=72)/@0x3a18310 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@683c03c} m=TO_BACK f=NONE leash=Surface(name=Task=69)/@0x13de09 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-23 12:41:48.655   748   805 V WindowManagerShell: Playing animation for (#209)android.os.BinderProxy@f217337@0
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@2be61bb
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@e78c6d8
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@912aa31
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@fb39516
+12-23 12:41:48.655   748   805 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@be75e97
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@1f7884
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@e36b86d
+12-23 12:41:48.655   748   805 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=209 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@345922f} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=72)/@0x3a18310 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@683c03c} m=TO_BACK f=NONE leash=Surface(name=Task=69)/@0x13de09 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-23 12:41:48.655   748   805 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@274d32e, appThread = android.app.IApplicationThread$Stub$Proxy@7aa1ecf, debugName = LauncherToDream }}
+12-23 12:41:48.655   748   805 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@bec605c, appThread = android.app.IApplicationThread$Stub$Proxy@c293f65, debugName = QuickstepLaunchHome }}
+12-23 12:41:48.655   748   805 V WindowManagerShell:  Delegate animation for #209 to null
+12-23 12:41:48.655 16057 16057 I DialerPreCallDialpadFragmentPeer: com.android.dialer.dialpadview.PreCallDialpadFragmentPeer.onStart:224 enter
+12-23 12:41:48.655   748   805 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@acbeca2
+12-23 12:41:48.655   748   805 V WindowManagerShell: start default transition animation, info = {id=209 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@345922f} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=72)/@0x3a18310 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@683c03c} m=TO_BACK f=NONE leash=Surface(name=Task=69)/@0x13de09 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-23 12:41:48.680   748   805 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@a3224b animAttr=0x9 type=OPEN isEntrance=false
+12-23 12:41:48.682   748   805 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@2dc4541 animAttr=0x8 type=OPEN isEntrance=true
+12-23 12:41:48.693 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer.getTabToSelect:854 Show last tab
+12-23 12:41:48.696 16057 16057 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: MAIN_OPEN_WITH_TAB_FAVORITE
+12-23 12:41:48.697 16057 16057 I Dialerhlz: com.android.dialer.largescreensupport.LargeScreenSupportEnabledFn.isContactsTwoColumnLayoutEnabled:29 Two column layout for contacts tab is disabled by OTA flag
+12-23 12:41:48.698 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainBottomNavBarNavigationTabListener.onSpeedDialSelected:2015 enter
+12-23 12:41:48.705 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer.handleDialOrAddCallIntent:889 Dial or add call intent
+12-23 12:41:48.705 16057 16057 I DialerMainSearchController: com.android.dialer.main.impl.MainSearchController.openSearchWithDialpadShown:217 isUserAction = false
+12-23 12:41:48.707   748   805 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@acbeca2
+12-23 12:41:48.708   748   805 W Looper  : Slow dispatch took 53ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@59dad4 m=0
+12-23 12:41:48.708   748   805 W Looper  : Slow delivery took 53ms wmshell.main h=android.os.Handler c=com.android.wm.shell.bubbles.BubbleController$BubblesImpl$$ExternalSyntheticLambda5@ae6f47d m=0
+12-23 12:41:48.708 16057 16057 I DialerMainSearchController: com.android.dialer.main.impl.MainSearchController.openSearchWithDialpadShown:224 dialpad already visible
+12-23 12:41:48.710 16057 16057 I DialerPreCallDialpadFragmentPeer: com.android.dialer.dialpadview.PreCallDialpadFragmentPeer.configureScreenFromIntent:333 action: android.intent.action.DIAL
+12-23 12:41:48.727 16057 16057 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: MAIN_OPEN_WITH_DIALPAD
+12-23 12:41:48.729 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer.onResume:959 enter
+12-23 12:41:48.737 16057 16057 I DialerDefaultDialerImpl: com.android.dialer.defaultdialer.impl.DefaultDialerImpl.isDefaultDialer:41 enter
+12-23 12:41:48.794 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainCallLogFragmentListener.onActivityResume:1857 enter
+12-23 12:41:48.794 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainCallLogFragmentListener.registerVoicemailStatusContentObserver:1779 enter
+12-23 12:41:48.794 16057 16079 I DialerAnnotatedCallLogRefreshStarterImpl: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshStarterImpl.refreshWithDirtyCheck:40 refreshWithDirtyCheck
+12-23 12:41:48.797   547   908 W ActivityManager: Unable to start service Intent { act=com.google.android.apps.tachyon.services.CLIENT_API pkg=com.google.android.apps.tachyon } U=0: not found
+12-23 12:41:48.799 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainCallLogFragmentListener.registerVoicemailStatusContentObserver:1782 register
+12-23 12:41:48.799   748   805 W Looper  : Drained
+12-23 12:41:48.802   748   821 W Looper  : Slow delivery took 32ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@3b8f5c9 m=0
+12-23 12:41:48.809   748   821 W Looper  : Drained
+12-23 12:41:48.809 16057 16057 I DialerCallLogQueryHandler: com.android.dialer.database.CallLogQueryHandler.fetchVoicemailStatus:76 fetching voicemail status
+12-23 12:41:48.835 16057 16057 W DialerFrameMetricServiceImpl: com.google.android.libraries.performance.primes.metrics.jank.FrameMetricServiceImpl.stopAsFuture:365 Measurement not found: MeasurementKey{rawStringEventName=null, noPiiEventName=Tidepods.Voice.AddCallButtonController.addCallClicked, isActivity=false}
+12-23 12:41:48.836 16057 16057 W DialerFrameMetricServiceImpl: com.google.android.libraries.performance.primes.metrics.jank.FrameMetricServiceImpl.stopAsFuture:365 Measurement not found: MeasurementKey{rawStringEventName=null, noPiiEventName=CallButtonPresenter.addCallClicked, isActivity=false}
+12-23 12:41:48.839 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.onResume:559 enter
+12-23 12:41:48.839 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.loadContacts:701 enter
+12-23 12:41:48.839 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.showContactsPermissionEmptyContentViewIfNoPermissions:859 enter
+12-23 12:41:48.840 16057 16057 I DialerSpeedDialUiContentLoader: com.android.dialer.speeddial.loader.SpeedDialUiContentLoader.loadSpeedDialBasicContents:170 enter
+12-23 12:41:48.840 16057 16057 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.loadSpeedDialUiItems:302 enter
+12-23 12:41:48.841 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.loadContacts:725 exiting
+12-23 12:41:48.842 16057 16057 I DialerPreCallDialpadFragmentPeer: com.android.dialer.dialpadview.PreCallDialpadFragmentPeer.onResume:234 enter
+12-23 12:41:48.843 16057 16057 I DialerPreCallDialpadFragmentPeer: com.android.dialer.dialpadview.PreCallDialpadFragmentPeer.configureScreenFromIntent:333 action: android.intent.action.DIAL
+12-23 12:41:48.850 16057 16057 I DialerCountryCodeProvider: com.android.dialer.assisteddialing.CountryCodeProvider.<init>:55 Using country codes: {CA, ES, GB, IN, JP, US}
+12-23 12:41:48.854 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:811 forceUpdate
+12-23 12:41:48.856   408   440 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+12-23 12:41:48.864 16057 16080 I DialerAnnotatedCallLogRefreshRequestRegulator: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshRequestRegulator.lambda$throttleInternalSequentially$0:98 throttle sequentially
+12-23 12:41:48.864 16057 16080 I DialerAnnotatedCallLogRefreshRequestRegulator: com.android.dialer.calllog.refresh.impl.AnnotatedCallLogRefreshRequestRegulator.lambda$throttleInternalSequentially$0:139 start refreshing, checkDirty=true
+12-23 12:41:48.864 16057 16080 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.refresh:109 submitting serialized refresh request
+12-23 12:41:48.865   408   440 D AudioFlinger: Client defaulted notificationFrames to 960 for frameCount 4360
+12-23 12:41:48.865 16057 16080 W DialerPostCallDao: com.android.dialer.postcall.impl.storage.PostCallDao.lambda$isPostCall$2:75 received null call connect time, returning false
+12-23 12:41:48.893 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:827 last updated at 0
+12-23 12:41:48.906   408   440 D AF::TrackHandle: OpPlayAudio: track:78 usage:3 not muted
+12-23 12:41:48.937   748   821 W Looper  : Slow dispatch took 45ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@3b8f5c9 m=0
+12-23 12:41:48.981 16057 16083 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.isIgnoreRttModeFlagSet:76 RTT carrier config ignore_rtt_mode_setting_bool is enabled.
+12-23 12:41:48.984 16057 16082 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.isIgnoreRttModeFlagSet:76 RTT carrier config ignore_rtt_mode_setting_bool is enabled.
+12-23 12:41:49.039 16057 16088 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 12:41:49.043 16057 16084 I DialerPreCallDialpadToneController: com.android.dialer.dialpadview.controller.PreCallDialpadToneController.lambda$init$0:81 Time for ToneGenerator creation: 366
+12-23 12:41:49.048   748   821 W Looper  : Slow dispatch took 41ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@3b8f5c9 m=0
+12-23 12:41:49.056 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.loadSpeedDialUiItemsInternal:309 enter
+12-23 12:41:49.056 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.getSpeedDialEntryDao:1285 enter
+12-23 12:41:49.056 16057 16085 I DialerSpeedDialEntryDatabaseHelper: com.android.dialer.speeddial.database.SpeedDialEntryDatabaseHelper.getAllEntries:195 enter
+12-23 12:41:49.079 16057 16103 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.isIgnoreRttModeFlagSet:76 RTT carrier config ignore_rtt_mode_setting_bool is enabled.
+12-23 12:41:49.083 16057 16082 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.lambda$isDeviceSupported$1:58 [RTT] isDeviceSupported: false
+12-23 12:41:49.090 16057 16085 I DialerSpeedDialEntryDatabaseHelper: com.android.dialer.speeddial.database.SpeedDialEntryDatabaseHelper.getAllEntries:233 exiting
+12-23 12:41:49.090 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.updateContactIdsAndLookupKeys:469 enter
+12-23 12:41:49.093 16057 16097 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.isIgnoreRttModeFlagSet:76 RTT carrier config ignore_rtt_mode_setting_bool is enabled.
+12-23 12:41:49.095 16057 16083 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.lambda$isDeviceSupported$1:58 [RTT] isDeviceSupported: false
+12-23 12:41:49.116   547   579 W system_server: Long monitor contention with owner binder:547_6 (846) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13404) waiters=0 in void com.android.server.am.ContentProviderHelper.handleProviderRemoval(com.android.server.am.ContentProviderConnection, boolean, boolean) for 123ms
+12-23 12:41:49.129 12553 15006 W SQLiteLog: (28) double-quoted string literal: ""
+12-23 12:41:49.130 16057 16103 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.lambda$isDeviceSupported$1:58 [RTT] isDeviceSupported: false
+12-23 12:41:49.132 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:835 Finished removing deleted and corrupted contacts.
+12-23 12:41:49.134 12553 15006 W SQLiteLog: (28) double-quoted string literal: ""
+12-23 12:41:49.160 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.updateContactIdsAndLookupKeysWithoutSourceId:507 enter
+12-23 12:41:49.160 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.updateContactIdsAndLookupKeysWithSourceId:622 enter
+12-23 12:41:49.160 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.getCountryIso:1301 enter
+12-23 12:41:49.161 16057 16085 I DialerLegacyCountryDetector: com.android.dialer.location.LegacyCountryDetector.getCurrentCountryIso:134 returning Redacted-2-chars
+12-23 12:41:49.178   748   748 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-23 12:41:49.209 16057 16097 I DialerRttDeviceCompatibility: com.android.dialer.rtt.settings.impl.configuration.RttDeviceCompatibility.lambda$isDeviceSupported$1:58 [RTT] isDeviceSupported: false
+12-23 12:41:49.247   748   821 W Looper  : Slow delivery took 40ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@3b8f5c9 m=0
+12-23 12:41:49.249   748   805 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#209)android.os.BinderProxy@f217337@0
+12-23 12:41:49.230 16057 16081 I DialerSystemCallLogDataSource: com.android.dialer.calllog.datasources.systemcalllog.SystemCallLogDataSource.lambda$isDirty$0:149 no max timestamp processed
+12-23 12:41:49.264 16057 16084 I DialerFrequentsSuggestContacts: com.android.dialer.suggestcontacts.impl.FrequentsSuggestContacts.lambda$retrieveSortedNumberScoresFromDatabase$13:496 empty database: true
+12-23 12:41:49.265 16057 16084 I DialerFrequentsSuggestContacts: com.android.dialer.suggestcontacts.impl.FrequentsSuggestContacts.calculateAndSaveScore:303 calculateAndSaveScore
+12-23 12:41:49.270 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$checkDirtyAndRebuildIfNecessary$2:137 isDirty: true
+12-23 12:41:49.270   547   570 V WindowManager: Finish Transition #209: created at 12-23 12:41:48.488 collect-started=0.033ms request-sent=5.371ms started=7.416ms ready=39.531ms sent=144.163ms finished=780.436ms
+12-23 12:41:49.270 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.rebuild:160 filling systemCallLogDataSource
+12-23 12:41:49.279 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:887 Finished building the smart dial table.
+12-23 12:41:49.281   748   805 V WindowManagerShell: Track 0 became idle
+12-23 12:41:49.281   748   805 V WindowManagerShell: All active transition animations finished
+12-23 12:41:49.281   748   805 W Looper  : Slow dispatch took 32ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@8e3d040 m=0
+12-23 12:41:49.283 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.getSpeedDialUiItemsFromEntries:731 enter
+12-23 12:41:49.283 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.getStarredContactsWithRawContactId:881 enter
+12-23 12:41:49.321 16057 16084 I DialerSystemCallLogDataSource: com.android.dialer.calllog.datasources.systemcalllog.SystemCallLogDataSource.lambda$fill$2:213 found 0 existing annotated call log ids
+12-23 12:41:49.381 16057 16081 I DialerSystemCallLogDataSource: com.android.dialer.calllog.datasources.systemcalllog.SystemCallLogDataSource.handleInsertsAndUpdatesInternal:417 no results for REGULAR_CALL
+12-23 12:41:49.382 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:909 Finished querying the smart dial table for contact names.
+12-23 12:41:49.383 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:964 Finished recreating index.
+12-23 12:41:49.390 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:970 Finished updating index stats.
+12-23 12:41:49.391 16057 16079 I DialerDialerDatabaseHelper: com.android.dialer.database.DialerDatabaseHelper.updateSmartDialDatabase:976 broadcasting smart dial update
+12-23 12:41:49.409 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.setSourceIdForNewStarredEntries:1239 enter
+12-23 12:41:49.413 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.requestHighResolutionPhoto:396 enter
+12-23 12:41:49.415   547   547 W AccessibilityManagerService:  wait for adding window timeout: 266
+12-23 12:41:49.420 16057 16085 I DialerSpeedDialEntryDatabaseHelper: com.android.dialer.speeddial.database.SpeedDialEntryDatabaseHelper.insertUpdateAndDelete:391 enter
+12-23 12:41:49.420 16057 16085 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.speedDialUiItemsWithUpdatedIds:426 enter
+12-23 12:41:49.420 16057 16081 I DialerSystemCallLogDataSource: com.android.dialer.calllog.datasources.systemcalllog.SystemCallLogDataSource.handleInsertsAndUpdatesInternal:417 no results for CALL_IN_DIRECT_BOOT_MODE
+12-23 12:41:49.446 16057 16084 I DialerSpeedDialUiContentLoader: com.android.dialer.speeddial.loader.SpeedDialUiContentLoader.extractNonDuplicatedSuggestedContacts:206 enter
+12-23 12:41:49.446 16057 16084 I DialerSpeedDialUiContentLoader: com.android.dialer.speeddial.loader.SpeedDialUiContentLoader.loadWifiIconsConfigForSpeedDialContents:243 enter
+12-23 12:41:49.451 16057 16085 I DialerSystemCallLogDataSource: com.android.dialer.calllog.datasources.systemcalllog.SystemCallLogDataSource.lambda$handleDeletes$6:687 found 0 call log entries to remove
+12-23 12:41:49.453 16057 16080 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$3:173 filling PhoneLookupDataSource
+12-23 12:41:49.475 16057 16085 I DialerDialerBlockedNumberPhoneLookupContributor: com.android.dialer.phonelookup.blockednumber.DialerBlockedNumberPhoneLookupContributor.getMostRecentInfo:99 getMostRecentInfo
+12-23 12:41:49.475 16057 16085 I DialerSystemBlockedNumberPhoneLookupContributor: com.android.dialer.phonelookup.blockednumber.SystemBlockedNumberPhoneLookupContributor.getMostRecentInfo:104 getMostRecentInfo
+12-23 12:41:49.483 16057 16077 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 12:41:49.484 16057 16085 I DialerLegacyCountryDetector: com.android.dialer.location.LegacyCountryDetector.getCurrentCountryIso:134 returning Redacted-2-chars
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: Error inserting flex_time=2794000 job_id=-1 period=5589000 source=16 requires_charging=0 preferred_network_type=1 target_class=com.google.android.gms.measurement.PackageMeasurementTaskService user_id=0 target_package=com.google.android.gms tag=Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG task_type=0 required_idleness_state=0 service_kind=0 source_version=231818000 persistence_level=1 preferred_charging_state=1 required_network_type=0 runtime=1798040509507 retry_strategy={"maximum_backoff_seconds":{"3600":0},"initial_backoff_seconds":{"30":0},"retry_policy":{"0":0}} last_runtime=0 [CONTEXT service_id=218 ]
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: pending_ops.tag, pending_ops.target_class, pending_ops.target_package, pending_ops.user_id (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1870)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at android.database.sqlite.SQLiteDatabase.insertOrThrow(SQLiteDatabase.java:1765)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):59)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-23 12:41:49.520  1909 16304 W NetworkScheduler: 	at java.lang.Thread.run(Thread.java:1012)
+12-23 12:41:49.536 16057 16080 I DialerFixedDialingNumberPhoneLookupContributor: com.android.dialer.fixeddialingnumber.impl.phonelookup.FixedDialingNumberPhoneLookupContributor.lambda$getFdnListFromUri$6:237 empty cursor
+12-23 12:41:49.548 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$3:173 filling VoicemailDataSource
+12-23 12:41:49.556 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$3:173 filling SpamCallDataSource
+12-23 12:41:49.556 16057 16084 I DialerSpamCallDataSource: com.android.dialer.calllog.datasources.spamcall.SpamCallDataSource.fill:81 fill
+12-23 12:41:49.556 16057 16084 I DialerSpamCallDataSource: com.android.dialer.calllog.datasources.spamcall.SpamCallDataSource.handleInserts:87 handleInserts
+12-23 12:41:49.559 16057 16085 I DialerCompositeSpam: com.android.dialer.spam.composite.CompositeSpam.lambda$batchDeleteCallSpamStatus$2:228 deleted 0 rows
+12-23 12:41:49.560 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$3:173 filling daj
+12-23 12:41:49.562 16057 16084 I DialerCallingNetworksStorage: com.android.dialer.callingnetworks.impl.CallingNetworksStorage.deleteAllMatching:301 Nothing to delete
+12-23 12:41:49.571 16057 16080 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$3:173 filling CallRecordingDataSource
+12-23 12:41:49.571 16057 16080 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.fill:97 enter
+12-23 12:41:49.571 16057 16080 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.handleInsertsAndUpdatesFromAnnotatedCallLog:112 enter
+12-23 12:41:49.572 16057 16080 I DialerCallRecordingDataSourceStatusService: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSourceStatusService.lambda$getTimestampOfLastSyncedCallRecordingInfoMillis$5:100 lastSyncedCallRecordingInfoTimestamp 0
+12-23 12:41:49.580 16057 16081 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.lambda$getAnnotatedCallLogIdsToCallRecordingInfoMap$13:350 lastSyncedCallRecordingInfoTimestamp 0
+12-23 12:41:49.589 16057 16084 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.handleDeletesFromAnnotatedCallLog:152 enter
+12-23 12:41:49.591 16057 16084 I DialerCallRecordingInfoStorageAsyncSqlite: com.android.dialer.callrecording.impl.storage.CallRecordingInfoStorageAsyncSqlite.deleteCallLogInitiated:477 enter
+12-23 12:41:49.594 16057 16084 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.addDeleteUpdatesFromCallRecordingInitiatedDeletes:196 enter
+12-23 12:41:49.597 16057 16080 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$4:186 applying mutations
+12-23 12:41:49.598 16057 16080 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$5:200 coalescing call history
+12-23 12:41:49.598 16057 16080 I DialerCallHistoryCoalescer: com.android.dialer.calllog.coalescer.CallHistoryCoalescer.coalesce:109 coalesce
+12-23 12:41:49.599 16057 16080 I DialerCallHistoryCoalescer: com.android.dialer.calllog.coalescer.CallHistoryCoalescer.coalesceWithSelection:166 coalesceWithSelection
+12-23 12:41:49.599 16057 16080 I DialerCallHistoryCoalescer: com.android.dialer.calllog.coalescer.CallHistoryCoalescer.coalesceWithSelection:166 coalesceWithSelection
+12-23 12:41:49.600 16057 16080 I DialerCallRecordingDataSource: com.android.dialer.callrecording.impl.calllog.CallRecordingDataSource.onSuccessfulFill:236 enter
+12-23 12:41:49.601 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$6:209 coalescing conversation history
+12-23 12:41:49.605 16057 16084 I DialerConversationHistoryCoalescer: com.android.dialer.calllog.coalescer.ConversationHistoryCoalescer.coalesce:100 coalesce
+12-23 12:41:49.608 16057 16085 I DialerCallHistoryCoalescer: com.android.dialer.calllog.coalescer.CallHistoryCoalescer.coalesceInternal:203 coalesceInternal
+12-23 12:41:49.609 16057 16079 I DialerConversationHistoryCoalescer: com.android.dialer.calllog.coalescer.ConversationHistoryCoalescer.coalesceInternal:125 coalesceInternal
+12-23 12:41:49.612 16057 16080 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.saveToFileForMissedCalls:121 saveToFileForMissedCalls
+12-23 12:41:49.614 16057 16077 I DialerCallHistoryCoalescer: com.android.dialer.calllog.coalescer.CallHistoryCoalescer.coalesceInternal:203 coalesceInternal
+12-23 12:41:49.615 16057 16085 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:162 start writing coalesced_rows_for_missed_calls
+12-23 12:41:49.616 16057 16085 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:167 finished writing coalesced_rows_for_missed_calls
+12-23 12:41:49.620 16057 16084 I DialerCoalescedRowsUpdatedNotifier: com.android.dialer.calllog.coalescer.CoalescedRowsUpdatedNotifier.notifyForCallLogMissedCalls:68 notifyForCallLogMissedCalls
+12-23 12:41:49.621 16057 16084 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.saveToFileForAllCalls:101 saveToFileForAllCalls
+12-23 12:41:49.621 16057 16081 I DialerCallerIdFeedbackPhoneLookupContributor: com.android.dialer.calleridfeedback.impl.phonelookup.CallerIdFeedbackPhoneLookupContributor.onSuccessfulBulkUpdate:133 Writing timestampOfLastCallerIdFeedbackLookup : 1798040509481
+12-23 12:41:49.622 16057 16085 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:162 start writing coalesced_rows_for_all_calls
+12-23 12:41:49.622 16057 16085 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:167 finished writing coalesced_rows_for_all_calls
+12-23 12:41:49.626 16057 16084 I DialerCoalescedRowsUpdatedNotifier: com.android.dialer.calllog.coalescer.CoalescedRowsUpdatedNotifier.notifyForCallLogAllCalls:57 notifyForCallLogAllCalls
+12-23 12:41:49.627 16057 16080 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.saveToFileForAllCallsInConversationHistory:142 saveToFileForAllCallsInConversationHistory
+12-23 12:41:49.631 16057 16077 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:162 start writing coalesced_rows_for_conversation_history_all_calls
+12-23 12:41:49.631 16057 16077 I DialerCoalescedRowsDao: com.android.dialer.calllog.coalescer.CoalescedRowsDao.save:167 finished writing coalesced_rows_for_conversation_history_all_calls
+12-23 12:41:49.633 16057 16084 I DialerCoalescedRowsUpdatedNotifier: com.android.dialer.calllog.coalescer.CoalescedRowsUpdatedNotifier.notifyForConversationHistory:79 notifyForConversationHistory
+12-23 12:41:49.633 16057 16084 I DialerRefreshAnnotatedCallLogWorker: com.android.dialer.calllog.refresh.impl.RefreshAnnotatedCallLogWorker.lambda$rebuild$7:219 coalesced row updated
+12-23 12:41:49.633 16057 16085 I DialerSystemCallLogUpdater: com.android.dialer.calllog.refresh.impl.SystemCallLogUpdater.getCallTypeUpdates:182 There are no system call log mutations
+12-23 12:41:49.642 16057 16085 I DialerSystemCallLogUpdater: com.android.dialer.calllog.refresh.impl.SystemCallLogUpdater.updateSystemCallLog:209 updated 0 rows
+12-23 12:41:49.647 16057 16084 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: ANNOTATED_CALL_LOG_NO_CHANGES_NEEDED
+12-23 12:41:49.848 16057 16079 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10130; state: DISABLED
+12-23 12:41:49.914 16057 16111 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#4) as ready
+12-23 12:41:49.922 16057 16111 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#5) as ready
+12-23 12:41:50.396 16596 16596 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-23 12:41:50.400 16596 16596 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-23 12:41:50.462   165   165 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-23 12:41:50.463 16596 16597 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-23 12:41:50.434     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-23 12:41:50.530  1632  1632 I GmmNavBroadcastRec: canHotwordForGmm is false
+12-23 12:41:50.557  1632  2093 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-23 12:41:50.781 16057 16057 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl$ServiceStateListener.onServiceStateChanged:284 enter
+12-23 12:41:50.791 16057 16057 I Choreographer: Skipped 114 frames!  The application may be doing too much work on its main thread.
+12-23 12:41:50.803 16057 16057 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: SHOW_SUGGESTED_RESULTS_BY_ENHANCED_CONTACT_VIEW_HOLDER_SUCCESSFULLY
+12-23 12:41:50.808 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainCallLogFragmentListener.onVoicemailStatusFetched:1796 onVoicemailStatusFetched
+12-23 12:41:50.809 16057 16057 I DialerMainActivityPeer: com.android.dialer.main.impl.MainActivityPeer$MainCallLogFragmentListener.onVoicemailStatusFetched:1798 new voicemail tab is enabled
+12-23 12:41:50.809 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.onSpeedDialUiItemListLoaded:751 enter
+12-23 12:41:50.809 16057 16057 I DialerSpeedDialUiItemMutator: com.android.dialer.speeddial.loader.SpeedDialUiItemMutator.updateDuoChannels:1137 enter
+12-23 12:41:50.811 16057 16057 I Dialerhlz: com.android.dialer.largescreensupport.LargeScreenSupportEnabledFn.isFavoriteTabTwoColumnLayoutEnabled:44 Two column layout for favorite tab is disabled by OTA flag
+12-23 12:41:50.812 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.showNoContactsEmptyContentView:898 enter
+12-23 12:41:50.815 16057 16057 I DialerSpeedDialFragmentPeer: com.android.dialer.speeddial.SpeedDialFragmentPeer.onSpeedDialUiItemListLoaded:798 exiting
+12-23 12:41:50.815 16057 16057 I DialerPrimesMetrics: com.android.dialer.metrics.primes.PrimesMetrics.recordMemory:109 recording memory for event: MainActivity.onResume
+12-23 12:41:50.841   547  2394 I ImeTracker: com.google.android.dialer:f047cec9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_ALWAYS_HIDDEN_STATE
+12-23 12:41:50.846   547  2394 I ImeTracker: com.google.android.dialer:f047cec9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-23 12:41:50.889  1376  1376 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-23 12:41:50.905  1376  1376 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-23 12:41:50.905  1376  1376 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.dialer fieldId=0 fieldName=null extras=null}, false)
+12-23 12:41:50.905  1376  1376 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-23 12:41:50.912 16057 16057 I DialerXatuMetricsWorker: com.android.dialer.xatu.impl.storage.postcall.XatuMetricsWorker.startWork:66 enter
+12-23 12:41:50.917 16057 16112 I OpenGLRenderer: Davey! duration=1940ms; Flags=0, FrameTimelineVsyncId=543684, IntendedVsync=5463885534456, Vsync=5465785534380, InputEventId=0, HandleInputStart=5465792869591, AnimationStart=5465792870696, PerformTraversalsStart=5465792898207, DrawStart=5465793728997, FrameDeadline=5463902201122, FrameInterval=5465791668504, FrameStartTime=16666666, SyncQueued=5465794321055, SyncStart=5465794511882, IssueDrawCommandsStart=5465794720030, SwapBuffers=5465798181690, FrameCompleted=5465825859398, DequeueBufferDuration=10661, QueueBufferDuration=2848648, GpuCompleted=5465825737858, SwapBuffersCompleted=5465825859398, DisplayPresentTime=0, CommandSubmissionCompleted=5465798181690, 
+12-23 12:41:50.929 16057 16057 I DialerCountryCodeProvider: com.android.dialer.assisteddialing.CountryCodeProvider.<init>:55 Using country codes: {CA, ES, GB, IN, JP, US}
+12-23 12:41:50.929  1376  1376 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: Error inserting flex_time=2792000 job_id=-1 period=5586000 source=16 requires_charging=0 preferred_network_type=1 target_class=com.google.android.gms.measurement.PackageMeasurementTaskService user_id=0 target_package=com.google.android.gms tag=Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG task_type=0 required_idleness_state=0 service_kind=0 source_version=231818000 persistence_level=1 preferred_charging_state=1 required_network_type=0 runtime=1798040511202 retry_strategy={"maximum_backoff_seconds":{"3600":0},"initial_backoff_seconds":{"30":0},"retry_policy":{"0":0}} last_runtime=0 [CONTEXT service_id=218 ]
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: pending_ops.tag, pending_ops.target_class, pending_ops.target_package, pending_ops.user_id (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:1870)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at android.database.sqlite.SQLiteDatabase.insertOrThrow(SQLiteDatabase.java:1765)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):59)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-23 12:41:51.205  1909 16307 W NetworkScheduler: 	at java.lang.Thread.run(Thread.java:1012)
+12-23 12:41:51.243 16057 16077 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 12:41:51.250 16057 16084 I DialerVoicemailTabImpl: com.android.dialer.voicemail.tab.impl.VoicemailTabImpl.lambda$getShouldShowTabDataSource$0:75 has active voicemail provider: true, archived voicemails count: 0
+12-23 12:41:51.265 16057 16085 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 12:41:51.388 16057 16077 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=f5c56e4d-586a-4d0a-8aec-8fc6ef572e92, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.xatu.impl.storage.postcall.XatuMetricsWorker } ]
+12-23 12:41:51.508   547  1583 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-23 12:41:51.625 16602 16602 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-23 12:41:51.627 16602 16602 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-23 12:41:51.646   165   165 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-23 12:41:51.648 16602 16603 I Gralloc4: mapper 4.x is not supported
+12-23 12:41:51.621     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-23 12:41:52.081     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16605 n tail=2000 logMask=19 pid=0 start=0ns deadline=0ns
+12-23 12:41:52.288 16610 16610 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-23 12:41:52.288 16610 16610 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-23 12:41:52.306   165   165 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-23 12:41:52.306 16610 16611 I Gralloc4: mapper 4.x is not supported
+12-23 12:41:52.281     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
